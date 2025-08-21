@@ -1,0 +1,21 @@
+{
+  "users": {
+    "424457960580710400": {
+      "458272061106946058": {
+        "xp": 16,
+        "level": 1,
+        "messages": 1,
+        "last_message": "2025-08-13T14:10:21.405228",
+        "total_xp_gained": 16
+      }
+    }
+  },
+  "settings": {
+    "xp_per_message": [
+      15,
+      25
+    ],
+    "cooldown": 60,
+    "level_up_notifications": true
+  }
+}
